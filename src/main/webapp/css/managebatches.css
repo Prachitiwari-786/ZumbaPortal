@@ -1,0 +1,70 @@
+@charset "UTF-8";
+body {
+	font-family: Arial;
+	background-color: #f9f9f9;
+}
+
+.container {
+	width: 700px;
+	margin: 40px auto;
+	background: #fff;
+	padding: 20px;
+	border-radius: 10px;
+	box-shadow: 0 0 10px #aaa;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 20px;
+}
+
+th, td {
+	padding: 10px;
+	border: 1px solid #ccc;
+	text-align: left;
+}
+
+th {
+	background-color: #007bff;
+	color: white;
+}
+
+.form-section {
+	margin-bottom: 20px;
+}
+
+input[type="text"] {
+	width: 90%;
+	padding: 8px;
+	margin: 5px 0;
+}
+
+input[type="submit"] {
+	padding: 8px 16px;
+	background-color: #28a745;
+	color: white;
+	border: none;
+	border-radius: 5px;
+}
+
+.delete-btn {
+	background-color: #dc3545;
+}
+
+.edit-btn {
+	background-color: #ffc107;
+}
+
+/* Flash message styling */
+div.success-message {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+div.error-message {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 15px;
+}

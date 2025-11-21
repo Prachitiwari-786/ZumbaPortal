@@ -1,0 +1,44 @@
+@charset "UTF-8";
+body {
+	font-family: Arial;
+	background-color: #f0f0f0;
+}
+
+.container {
+	width: 500px;
+	margin: 40px auto;
+	background: #fff;
+	padding: 20px;
+	border-radius: 10px;
+	box-shadow: 0 0 10px #aaa;
+}
+
+h2 {
+	text-align: center;
+}
+
+input[type="text"], input[type="email"], input[type="date"] {
+	width: 100%;
+	padding: 10px;
+	margin: 10px 0;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+}
+
+.batch-options {
+	margin: 10px 0;
+}
+
+.batch-options label {
+	margin-right: 20px;
+}
+
+input[type="submit"] {
+	padding: 10px 20px;
+	background-color: #28a745;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	display: block;
+	margin: 20px auto;
+}
